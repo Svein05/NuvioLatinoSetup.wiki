@@ -15,7 +15,3 @@
 💻 [Repositorio](https://github.com/Svein05/NuvioLatinoSetup)  
 💡 [Sugerir una mejora](https://github.com/Svein05/NuvioLatinoSetup/issues)  
 💬 [Comunidad en Discord](https://discord.gg/EubYtJVJEc)
-
----
-
-<sub>Hecho para disfrutar Nuvio en español latino.</sub>
