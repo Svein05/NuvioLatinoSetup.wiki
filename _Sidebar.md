@@ -1,5 +1,3 @@
-# ✦ Nuvio Latino Setup
-
 ## **Navegación**
 
 - [🏠 Inicio](Home)
