@@ -1,13 +1,21 @@
-### ✦ Nuvio Latino Setup
+## ✦ Nuvio Latino Setup
 
-Tu espacio para configurar colecciones y metadatos en español latino.
+[🏠 Inicio](Home)  
 
 ---
 
-**Navegación**
+## **Navegación**
 
-🏠 [[Inicio|Home]]  
-🗺️ [[Roadmap]]
+### Usar el asistente
+
+- [🚀 Guía de instalación](Guia-de-instalacion)
+- [🎬 Colecciones y personalización](Colecciones-y-personalizacion)
+- [🔑 Claves e integraciones](Claves-e-integraciones)
+
+### Información y ayuda
+
+- [🛠️ Ayuda y preguntas frecuentes](Ayuda)
+- [🗺️ Roadmap](Roadmap)
 
 ---
 
