@@ -9,8 +9,6 @@
 - [🛠️ Ayuda y preguntas frecuentes](Ayuda)
 - [🗺️ Roadmap](Roadmap)
 
----
-
 ## **Enlaces útiles**
 
 🌐 [Abrir el asistente](https://guia.lat-add.com/)  
