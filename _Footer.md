@@ -1,5 +1,3 @@
----
-
 **✦ Nuvio Latino Setup** · Colecciones y metadatos en español latino para Nuvio
 
 [🌐 Abrir el asistente](https://guia.lat-add.com/) · [💻 GitHub](https://github.com/Svein05/NuvioLatinoSetup) · [💬 Comunidad](https://discord.gg/EubYtJVJEc)
