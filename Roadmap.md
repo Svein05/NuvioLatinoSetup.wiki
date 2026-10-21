@@ -34,6 +34,37 @@ Estas conexiones son opcionales. El seguimiento automático de reproducción req
 
 Estas funciones podrían añadirse a la arquitectura actual de web estática y Cloudflare Workers. No requieren necesariamente trasladar la web a otro proveedor de hosting.
 
+## Setup exprés desde Discord
+
+- [ ] Estudiar un comando `/setup` en el bot de la comunidad para instalar un preset directamente en Nuvio.
+- [ ] Reducir el flujo a conectar la cuenta, elegir perfil, seleccionar preset y confirmar la instalación.
+- [ ] Mantener la lógica del setup en una API propia; el bot comunitario gestionaría comandos, menús y respuestas.
+- [ ] Vincular la cuenta de Nuvio mediante una página segura, sin solicitar contraseñas en Discord.
+- [ ] Ofrecer un enlace al asistente web para editar colecciones, usar Mini Nuvio o descargar archivos.
+
+Esta integración depende de que los responsables del bot comunitario acepten conectar el comando con la API del proyecto.
+
+## Entorno de pruebas
+
+- [ ] Mantener `main` publicado en GitHub Pages y desplegar `develop` en una URL de testing compartible.
+- [ ] Separar la configuración y los endpoints de producción y testing.
+- [ ] Usar almacenamiento de pruebas para los contadores de setups y avatares, sin leer ni modificar las cifras reales.
+- [ ] Probar las operaciones sobre Nuvio con cuentas o perfiles destinados a testing.
+- [ ] Revisar los orígenes permitidos y las credenciales necesarias para la URL de testing.
+
+## Consistencia del ranking de avatares
+
+- [ ] Registrar el uso del avatar cuando se crea un perfil desde el wizard de `/configuration`.
+- [ ] Revisar que el incremento del ranking ocurra después de confirmar que Nuvio guardó el avatar.
+- [ ] Definir qué representa el ranking: selecciones guardadas o perfiles que actualmente usan cada avatar.
+
+Actualmente, la creación de perfiles con avatar desde `/account` intenta registrar el uso, mientras que la creación desde `/configuration` no lo hace. El ranking limita los incrementos por avatar y sesión de navegador, por lo que no equivale al número exacto de perfiles.
+
+## Documentación de la comunidad
+
+- [ ] Completar las guías de instalación, personalización, integraciones y ayuda de esta Wiki.
+- [ ] Evaluar la actualización automática del roadmap a partir de issues y milestones de GitHub.
+
 ---
 
 ¿Tienes una sugerencia? Puedes compartirla mediante un issue en el repositorio. Este roadmap expresa planes en evaluación y no establece fechas de lanzamiento.
