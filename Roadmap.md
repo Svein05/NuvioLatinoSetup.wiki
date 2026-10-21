@@ -70,6 +70,17 @@ Esta integración depende de que los responsables del bot comunitario acepten co
 - [ ] Probar las operaciones sobre Nuvio con cuentas o perfiles destinados a testing.
 - [ ] Revisar los orígenes permitidos y las credenciales necesarias para la URL de testing.
 
+## Secretos y servicios de servidor
+
+- [ ] Mover el envío de sugerencias de avatares al Worker y guardar `DISCORD_WEBHOOK_URL` como secreto del Worker; dejar de incluir el webhook en el JavaScript publicado.
+- [ ] Mover la lectura y el incremento del ranking de avatares al Worker. Guardar `UPSTASH_REDIS_REST_TOKEN` como secreto y `UPSTASH_REDIS_REST_URL` como configuración del Worker, sin exponer el token al navegador.
+- [ ] Revisar `COUNTER_PRIMARY_GET` y `COUNTER_PRIMARY_HIT`: si sus URL permiten leer o incrementar directamente, sustituirlas en el frontend por endpoints del Worker con controles de uso y almacenamiento separado para producción y testing.
+- [ ] Comprobar si `TMDB_API_KEY` se utiliza en algún despliegue; mantenerla solo donde se ejecuten las llamadas a TMDB o retirarla de GitHub Secrets si no se usa.
+- [ ] Dejar en GitHub Actions únicamente las credenciales necesarias para el despliegue y las variables que ese proceso deba utilizar sin publicarlas en los archivos estáticos.
+- [ ] Tras migrar el webhook y el token de Upstash, reemplazar las credenciales que se hayan publicado en JavaScript.
+
+Actualmente, el workflow de GitHub Pages inserta el webhook de Discord y el token REST de Upstash en archivos JavaScript servidos al navegador. Guardarlos inicialmente en GitHub Secrets no los mantiene privados después de esa inserción.
+
 ## Consistencia del ranking de avatares
 
 - [ ] Registrar el uso del avatar cuando se crea un perfil desde el wizard de `/configuration`.
