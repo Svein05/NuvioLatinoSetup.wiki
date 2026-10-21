@@ -14,6 +14,24 @@ Este roadmap reúne las mejoras que estamos estudiando. Las funciones, el orden 
 
 La primera versión de esta función se centraría en MDBList para ofrecer un flujo sencillo y fiable. El contenido de las listas seguiría actualizándose a través de AIOmetadata, según la disponibilidad y caché del servicio.
 
+## Mejoras del asistente de configuración
+
+### Paso final
+
+- [ ] Dar protagonismo al botón «Ejecutar configuración automática» como acción principal visible.
+- [ ] Agrupar las descargas en un desplegable llamado «Archivos de Configuración», que muestre todos los archivos disponibles al abrirse.
+
+### Paso de API keys
+
+- [ ] Quitar los campos de API key de TheTVDB y de búsqueda inteligente.
+- [ ] Ocultar el campo de RPDB en la interfaz, manteniendo su valor fijo en la configuración generada.
+- [ ] Mover el botón «Probar API keys» a la parte superior derecha, junto al título del paso, para darle mayor visibilidad.
+
+### Paso de ajustes
+
+- [ ] Al activar los badges, desplegar con una animación fluida las opciones que ya existen.
+- [ ] Contraer automáticamente las opciones al seleccionar un pack de badges para liberar espacio y facilitar el acceso a los ajustes de pósters.
+
 ## Conexiones de cuentas en el asistente
 
 - [ ] Estudiar la conexión de Trakt para recomendaciones, watchlist y listas personales.
